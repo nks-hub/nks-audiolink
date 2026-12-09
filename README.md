@@ -139,6 +139,7 @@ The comparison separates completed SDK, audio recovery, UI, meter and packaging 
 
 - 📧 **Email:** dev@nks-hub.cz
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nks-audiolink/issues)
+- ⭐ **Stars:** if you use NKS AudioLink, a star on GitHub helps other people find it.
 
 ## License
 
