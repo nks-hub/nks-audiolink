@@ -141,6 +141,8 @@ The comparison separates completed SDK, audio recovery, UI, meter and packaging 
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/nks-audiolink/issues)
 - ⭐ **Stars:** if you use NKS AudioLink, a star on GitHub helps other people find it.
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nks-audiolink?style=social)](https://github.com/nks-hub/nks-audiolink/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details. NAudio has its own MIT license; packages also include the licenses for the bundled .NET runtime. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
