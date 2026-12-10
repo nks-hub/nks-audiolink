@@ -147,7 +147,7 @@ MIT License — see [LICENSE](LICENSE) for details. NAudio has its own MIT licen
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nks-audiolink&type=Date)](https://www.star-history.com/#nks-hub/nks-audiolink&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nks-audiolink&type=Date)](https://www.star-history.com/?repos=nks-hub%2Fnks-audiolink&type=date)
 
 ---
 
